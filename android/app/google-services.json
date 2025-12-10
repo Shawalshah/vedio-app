@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1051877725930",
+    "project_id": "video-app-f9000",
+    "storage_bucket": "video-app-f9000.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1051877725930:android:615485cb28aa550f7b2993",
+        "android_client_info": {
+          "package_name": "com.example.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsQq-iN8BnmH1h09-8ZEMhsBlile8-dKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
